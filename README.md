@@ -1,6 +1,6 @@
 # agentffm
 
-`agentffm` 是从 AgentD 中抽出的数据提取与 RAG 领域问答模块原型。
+`agentffm` 是数据提取与 RAG 领域问答模块原型。
 
 它包含：
 
